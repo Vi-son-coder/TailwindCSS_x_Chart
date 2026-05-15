@@ -1,0 +1,73 @@
+@import "tailwindcss";
+* {
+  @apply box-border;
+}
+@layer utilities {
+  .flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+li {
+  @apply p-4 rounded-lg cursor-pointer text-xl hover:bg-white/10 flex items-center gap-2;
+}
+.block_percen {
+  @apply p-6 border border-gray-200 rounded-lg flex justify-between relative hover:shadow-xl duration-200 hover:transition-shadow;
+}
+.aside_icon {
+  @apply flex flex-col leading-8;
+}
+.describe {
+  @apply text-gray-500;
+}
+.number {
+  @apply text-3xl font-medium;
+}
+.percen {
+  @apply flex items-center text-green-600 text-sm mt-3;
+}
+.icon {
+  @apply flex items-center justify-center p-2 absolute right-6 w-12 h-12 rounded-lg text-white;
+}
+.progress_bar {
+  @apply grid-cols-1 mt-5 grid gap-2;
+}
+.progress_describe {
+  @apply flex justify-between text-lg ;
+}
+.progress_contain{
+  @apply bg-gray-200 h-3 rounded-2xl w-full;
+}
+
+.smNav{
+  /* theme() mới dùng để lấy giá trị làm điều kiện được còn var() chỉ có thể lấy giá trị khi ở trong {} */
+  @media(width >= theme(--breakpoint-sm)){
+   @apply relative row-span-2;
+  }
+}
+.menu{
+  @media(width >= theme(--breakpoint-sm)){
+    @apply flex flex-1 flex-col translate-0;
+  }
+}
+header{
+  @media(width>=theme(--breakpoint-sm)){
+    @apply m-0;
+  }
+}
+
+.block_chiso{
+  @media(width >= 900px){
+    @apply grid-cols-2 grid-rows-2;
+  }
+  @media(width >= theme(--breakpoint-xl)){
+    @apply grid-cols-4 grid-rows-1
+  }
+}
+.block_chart{
+  @media(width >= theme(--breakpoint-xl)){
+    @apply  grid-cols-2 grid-rows-1;
+  }
+}
